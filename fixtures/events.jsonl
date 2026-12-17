@@ -1,0 +1,5 @@
+{"timestamp":"2026-12-17T10:00:00Z","event":"auth_failure","source_ip":"192.0.2.44","user":"demo"}
+{"timestamp":"2026-12-17T10:01:00Z","event":"auth_failure","source_ip":"192.0.2.44","user":"demo"}
+{"timestamp":"2026-12-17T10:02:00Z","event":"auth_failure","source_ip":"192.0.2.44","user":"demo"}
+{"timestamp":"2026-12-17T10:03:00Z","event":"dns","domain":"EXAMPLE.INVALID."}
+{"timestamp":"2026-12-17T10:04:00Z","event":"auth_success","source_ip":"192.0.2.12","user":"demo"}

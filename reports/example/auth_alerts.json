@@ -1,0 +1,7 @@
+[
+  {
+    "source_ip": "192.0.2.44",
+    "failures": 3,
+    "threshold": 3
+  }
+]

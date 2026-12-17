@@ -1,5 +1,7 @@
 # Python Security Toolkit
 
+[![Lab validation](https://github.com/marvillanuevaherrero/03-python-security-toolkit/actions/workflows/ci.yml/badge.svg)](https://github.com/marvillanuevaherrero/03-python-security-toolkit/actions/workflows/ci.yml)
+
 An offline defensive command-line toolkit for integrity monitoring, indicator matching and authentication-log analysis, with machine-readable output and regression tests.
 
 **Author:** Mar Villanueva Herrero · Cybersecurity engineering portfolio
@@ -64,9 +66,6 @@ No network scanning, credential collection or external enrichment. Indicators ar
 
 The tracked sample artifacts can be regenerated using the commands above. Keep any real evidence out of public Git history. Do not publish identifying logs, credentials or customer information. The tests verify the implemented behavior, not an external environment.
 
-## Suggested GitHub topics
-
-python, security-automation, file-integrity, threat-detection
 
 ## License
 
